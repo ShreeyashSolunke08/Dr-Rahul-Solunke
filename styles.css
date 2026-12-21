@@ -386,6 +386,43 @@
   color: #fff;
 }
 
+.dossier-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+
+.dossier-ext-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy-800);
+}
+
+[data-theme="dark"] .dossier-ext-link {
+  color: var(--gold-400);
+}
+
+.principal-desk-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.principal-desk-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pub-actions-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 6px;
+}
+
 /* Shimmer Sweep on Gold Buttons */
 .btn-gold {
   position: relative;

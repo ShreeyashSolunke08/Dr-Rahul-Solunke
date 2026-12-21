@@ -263,8 +263,8 @@
 
     const parsedMetrics = [
       { count: 16, suffix: "+ Yrs", label: data.metrics[0].label },
-      { count: 45, suffix: "", label: data.metrics[1].label },
-      { count: 23, suffix: "", label: data.metrics[2].label },
+      { count: data.publications.length, suffix: "", label: data.metrics[1].label },
+      { count: data.patents.length, suffix: "", label: data.metrics[2].label },
       { count: 20, suffix: "+", label: data.metrics[3].label }
     ];
 
@@ -642,13 +642,18 @@
 
       listEl.innerHTML = filtered
         .map(
-          (p) => `
+          (p, idx) => `
           <article class="pub-item">
-            <span class="pub-num">#${String(p.id).padStart(2, "0")}</span>
+            <span class="pub-num">#${String(idx + 1).padStart(2, "0")}</span>
             <span class="pub-year">${escapeHTML(p.year)}</span>
             <div class="pub-citation">
               ${escapeHTML(p.citation)}
               <div class="pub-actions-inline">
+                ${
+                  p.url
+                    ? `<a class="pub-lookup-link" href="${escapeHTML(p.url)}" target="_blank" rel="noopener noreferrer">Read Full Paper (PDF) &nearr;</a>`
+                    : ""
+                }
                 <a class="pub-lookup-link" href="https://scholar.google.com/scholar?q=${encodeURIComponent(p.citation.slice(0, 120))}" target="_blank" rel="noopener noreferrer">
                   Lookup on Google Scholar &nearr;
                 </a>
@@ -670,6 +675,11 @@
           <h4>${escapeHTML(b.title)}</h4>
           <p>${escapeHTML(b.authors)}</p>
           <p class="book-pub">${escapeHTML(b.publisher)}</p>
+          ${
+            b.url
+              ? `<p style="margin-top:8px;"><a class="pub-lookup-link" href="${escapeHTML(b.url)}" target="_blank" rel="noopener noreferrer">View Author Profile on AGPH Books &nearr;</a></p>`
+              : ""
+          }
         </article>`
       )
       .join("");

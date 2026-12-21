@@ -11,6 +11,11 @@ const PROFILE_DATA = {
     phones: ["9421367742", "9011604161"],
     emails: ["rahulsolunke1986@gmail.com", "srs1986@yahoo.com"],
     linkedin: "https://www.linkedin.com/in/dr-rahul-s-solunke-b495b8153",
+    googleScholar: "https://share.google/fJxRinVxQy5CPsgfx",
+    researchGate: "https://www.researchgate.net/scientific-contributions/Rahul-Shivajirao-Solunke-2285576218",
+    agphAuthor: "https://store.agphbooks.com/author/dr-rahul-s-solunke",
+    principalsDesk: "https://godavaripharmedu.com/pages.php?GIP=pdesk",
+    institutionSite: "https://godavaripharmedu.com/",
     correspondenceAddress:
       "Flat No. 301, 3rd Floor, Shree Heights, Beside Om Sai Residency, LIC Colony, Near Soni Garden, Latur, Dist. Latur - 413512, Maharashtra, India.",
     permanentAddress:
@@ -425,7 +430,13 @@ const PROFILE_DATA = {
     }
   ],
   publications: [
-    { id: 1, year: "2024", citation: "Rahul Shivajirao Solunke, Ankur Patel, Swati Vinod Jogdand, Pankaj Mohan Pimpalshende, Sameer Shafi, and Shilpa Rana. Formulation and Evaluation of Floating Drug Delivery System of Diltiazem Hydrochloride. African Journal of Biological Sciences. 2024; 6(6): 1748-1760. ISSN: 2663-2187." },
+    {
+      id: 1,
+      year: "2024",
+      url: "https://www.ijpsjournal.com/assetsbackoffice/uploads/article/Quality-by-Design--QbD--Based-Development-and-Quality-Evaluation-of-Orodispersible-Tablets-of-Atypical-Antipsychotic-Drugs--A-Comprehensive-Review.pdf",
+      citation: "Rahul Shivajirao Solunke et al. Quality-by-Design (QbD) Based Development and Quality Evaluation of Orodispersible Tablets of Atypical Antipsychotic Drugs: A Comprehensive Review. International Journal of Pharmaceutical Sciences (IJPS)."
+    },
+    { id: 2, year: "2024", citation: "Rahul Shivajirao Solunke, Ankur Patel, Swati Vinod Jogdand, Pankaj Mohan Pimpalshende, Sameer Shafi, and Shilpa Rana. Formulation and Evaluation of Floating Drug Delivery System of Diltiazem Hydrochloride. African Journal of Biological Sciences. 2024; 6(6): 1748-1760. ISSN: 2663-2187." },
     { id: 2, year: "2024", citation: "Dr. Rahul Shivajirao Solunke, Dr. S. Valarmathi, Jyoti A. Admuthe, Dr. Pankaj Mohan Pimpalshende, Dr. Ruby Philip, Nilesh Ramesh Bonde, Meenakshi and Arghya Paria. Formulation and Optimization of Topical Creams for Dermatological Disorders. Educational Administration: Theory and Practice. 2024; 30(5): 10653-10659. ISSN: 2148-2403." },
     { id: 3, year: "2024", citation: "Rahul Shivajirao Solunke, Nazim Uddin, Seema Joshi Trivedi, Jayendrasing Bayas, Monika, Ishita Sharma, Kukadiya Jaykumar C. and Abhijeet Ojha. A Proniosomal Drug Delivery System for Targeting the Brain: Design, Development, and Formulation. African Journal of Biological Sciences. 2024; 6(Si3): 765-773. ISSN: 2663-2187." },
     { id: 4, year: "2024", citation: "Rahul Shivajirao Solunke, Sangram M. Mane, Sameer Shafi, Sirisha Pattem, Ankush Kerketta, Vikas Gawali, Susmita Basak and Nazim Uddin. Carvedilol-Loaded Polymeric Nanoparticles for Treatment of Hypertension: Formulation and Development. African Journal of Biological Sciences. 2024; 6(Si3): 491-501. ISSN: 2663-2187." },
@@ -490,7 +501,8 @@ const PROFILE_DATA = {
     {
       title: "Pharmaceutical Engineering",
       authors: "Dr. Rahul S. Solunke, Prof. Ajeet Singh, Dr. D. Christopher Vimalson, Dr. R.E. Ugandar",
-      publisher: "AGPH Books (Academic Guru Publishing House), Bhopal, Madhya Pradesh"
+      publisher: "AGPH Books (Academic Guru Publishing House), Bhopal, Madhya Pradesh",
+      url: "https://store.agphbooks.com/author/dr-rahul-s-solunke"
     }
   ],
   bookChapters: [
