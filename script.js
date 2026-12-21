@@ -735,9 +735,10 @@
   }
 
   function setupInteractions() {
-    // Multi-page navigation buttons
+    // Multi-page navigation buttons & crawlable anchor links
     document.querySelectorAll("[data-nav]").forEach((el) => {
-      el.addEventListener("click", () => {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
         navigateTo(el.getAttribute("data-nav"));
       });
     });
