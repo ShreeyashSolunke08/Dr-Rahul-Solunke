@@ -1028,7 +1028,7 @@
         passcodeInput.value = "";
         renderInbox();
       } else {
-        loginError.textContent = "Incorrect passcode. Try 'solunke1986'.";
+        loginError.textContent = "Incorrect passcode. Please try again.";
       }
     });
 
